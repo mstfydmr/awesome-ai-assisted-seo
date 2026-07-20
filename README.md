@@ -86,6 +86,7 @@ Technical SEO is where AI-assisted workflows show their strongest productivity g
 - **[seo-audit-for-claude-code](https://github.com/agencekoeki/seo-audit-for-claude-code)** — **Sébastien Grillot's** open-source audit toolkit. Each audit is a maieutic agent that asks targeted questions, collects data, and produces an expert-grade verdict. Built specifically to replace one-shot AI audits with guided multi-turn analysis.
 - **[JetOctopus](https://jetoctopus.com/)** — Log file analysis with AI-assisted anomaly detection. For sites that cannot fit in Screaming Frog's memory.
 - **[Ahrefs Site Audit — AI Suggestions](https://ahrefs.com/site-audit)** — The AI layer on top of a solid crawler. Useful to triage hundreds of errors quickly.
+- **[Screpy](https://screpy.com/)** — AI SEO workspace for technical audits, crawling, Core Web Vitals, uptime monitoring, and reports.
 - **[Google Search Console API + Claude](https://developers.google.com/webmaster-tools/v1/api_reference_index)** — Pull GSC data into a Claude conversation and ask analytical questions. The 200K-token context makes page-level + query-level cross-analysis feasible.
 
 ---
